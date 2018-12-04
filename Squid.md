@@ -1,4 +1,4 @@
-Squid is tested [as packaged on Arch linux](https://www.archlinux.org/packages/community/x86_64/squid/).
+[Squid](http://www.squid-cache.org) is tested [as packaged on Arch linux](https://www.archlinux.org/packages/community/x86_64/squid/).
 
 Diff from `squid.conf.default`:
 
