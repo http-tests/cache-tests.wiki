@@ -2,7 +2,7 @@ Squid is tested [as packaged on Arch linux](https://www.archlinux.org/packages/c
 
 Diff from `squid.conf.default`:
 
-~~~
+~~~ diff
 55c55
 < http_access allow localnet
 ---
