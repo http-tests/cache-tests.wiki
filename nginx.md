@@ -1,4 +1,4 @@
-nginx is tested [as packaged on Arch Linux](https://www.archlinux.org/packages/extra/x86_64/nginx-mainline/).
+[nginx](http://nginx.org) is tested [as packaged on Arch Linux](https://www.archlinux.org/packages/extra/x86_64/nginx-mainline/).
 
 Diff from vanilla `nginx.conf`:
 
