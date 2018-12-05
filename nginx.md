@@ -18,7 +18,5 @@ Diff from vanilla `nginx.conf`:
 ---
 >             proxy_pass http://localhost:8080;
 >             proxy_cache my-cache;
->             proxy_cache_valid  200 302  60m;
->             proxy_cache_valid  404      1m;
 >             proxy_cache_revalidate on;
 ~~~
