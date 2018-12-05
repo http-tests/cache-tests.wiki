@@ -3,11 +3,12 @@
 `mod_cache` configuration:
 
 ~~~
-    CacheEnable socache /
-    CacheSocache dbm:/tmp/socache
-    CacheSocacheMaxSize 102400
+    CacheEnable disk /
+    CacheRoot /var/cache/apache
+    CacheDirLevels 5
+    CacheDirLength 3
     CacheIgnoreNoLastMod On
-    CacheSocacheMinTime 0
+    CacheStoreExpired On
     CacheNegotiatedDocs On
     UseCanonicalName On
 ~~~
