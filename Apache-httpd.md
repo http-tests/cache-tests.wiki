@@ -7,6 +7,7 @@
     CacheRoot /var/cache/apache
     CacheDirLevels 5
     CacheDirLength 3
+    CacheDefaultExpire 0
     CacheIgnoreNoLastMod On
     CacheStoreExpired On
     CacheNegotiatedDocs On
