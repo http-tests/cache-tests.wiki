@@ -1,3 +1,3 @@
-[Apache Traffic Server](https://trafficserver.apache.org) is [built from source](https://docs.trafficserver.apache.org/en/latest/getting-started/index.en.html#installing-from-source-code). 
+[Apache Traffic Server](https://trafficserver.apache.org) is tested as packaged on Ubuntu. 
 
-Configuration is [as documented for a reverse proxy](https://docs.trafficserver.apache.org/en/latest/getting-started/index.en.html#configuring-a-reverse-proxy).
+See the [Dockerfile](https://github.com/http-tests/cache-tests/blob/master/docker/Dockerfile) and [configuration](https://github.com/http-tests/cache-tests/tree/master/docker/trafficserver).
