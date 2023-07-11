@@ -19,3 +19,5 @@ The `Caddyfile` is:
   }
 }
 ~~~
+
+(`default_cache_control` is set so that Caddy doesn't cache things without `Cache-Control`; unfortunately, it is passed downstream)
